@@ -77,3 +77,15 @@ volverInicio.addEventListener("click", function() {
     });
 
 });
+
+/* PAUSAR MUSICA CUANDO LA PAGINA PASE A SEGUNDO PLANO */
+
+document.addEventListener("visibilitychange", function() {
+
+    const musica = document.getElementById("musica");
+
+    if (document.hidden) {
+        musica.pause();
+    }
+
+});
