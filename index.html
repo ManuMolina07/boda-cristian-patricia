@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda de Cristian y Patricia</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- PORTADA Y SOBRE -->
+    <main class="portada">
+
+        <p class="invitacion">
+            TENEMOS EL AGRADO DE INVITARLES A:
+        </p>
+
+        <div class="sobre" id="sobre">
+
+            <div class="solapa"></div>
+
+            <div class="carta">
+                <p>Nuestra boda</p>
+                <h1>C &amp; P</h1>
+            </div>
+
+            <div class="sello">C ♥ P</div>
+
+            <img
+                src="arreglos-florales.png"
+                class="arreglos-florales"
+                alt=""
+            >
+
+        </div>
+
+        <h1 class="nombres">Cristian &amp; Patricia</h1>
+
+        <button id="abrir">ABRIR INVITACIÓN</button>
+
+    </main>
+
+
+    <!-- CONTENIDO DE LA INVITACIÓN -->
+    <section class="contenido" id="contenido">
+
+        <!-- BIENVENIDA CON IMAGEN DE FONDO -->
+        <div class="bloque-bienvenida">
+
+            <p class="subtitulo">UN DÍA ESPECIAL</p>
+
+            <h1>¡Nos casamos!</h1>
+
+            <p class="mensaje">
+                Hay momentos que se vuelven inolvidables
+                cuando los compartimos con las personas
+                que queremos.
+            </p>
+
+            <div class="separador"></div>
+
+        </div>
+
+
+        <!-- NUESTRA HISTORIA -->
+        <section class="historia">
+
+            <p class="subtitulo">NUESTRA HISTORIA</p>
+
+            <h2>Un amor que nos une</h2>
+
+            <p>
+                Cada historia de amor tiene un comienzo,
+                y la nuestra nos ha llevado hasta este
+                momento tan especial.
+            </p>
+
+            <p>
+                Hoy queremos compartir nuestra felicidad
+                con las personas que forman parte de
+                nuestras vidas.
+            </p>
+
+        </section>
+
+
+        <!-- DETALLES DE LA CEREMONIA -->
+        <section class="detalles">
+
+            <p class="subtitulo">ACOMPÁÑANOS</p>
+
+            <h2>Nuestra ceremonia</h2>
+
+            <p class="mensaje">
+                Queremos compartir contigo el inicio
+                de esta nueva etapa de nuestras vidas.
+            </p>
+
+
+            <div class="detalle-item">
+
+                <h3>FECHA</h3>
+
+                <p>Sábado 26 de diciembre de 2026</p>
+
+            </div>
+
+
+            <div class="detalle-item">
+
+                <h3>HORA</h3>
+
+                <p>11:30 de la mañana</p>
+
+                <p>Inicio del acto de matrimonio</p>
+
+            </div>
+
+
+            <div class="detalle-item">
+
+                <h3>LUGAR</h3>
+
+                <p>Calle México N.º 318</p>
+
+                <p>Barrio Petrolero</p>
+
+                <p>Sucre, Bolivia</p>
+
+            </div>
+
+
+            <!-- UBICACIÓN GOOGLE MAPS -->
+            <div class="ubicacion">
+
+                <h3>¿CÓMO LLEGAR?</h3>
+
+                <p>Te esperamos en nuestra casa.</p>
+
+                <a
+                    href="https://maps.app.goo.gl/YPUDRHaSi4k94V1x9"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="boton-mapa"
+                >
+                    VER UBICACIÓN EN GOOGLE MAPS
+                </a>
+
+            </div>
+
+
+            <p class="firma">
+                Será una alegría contar con tu presencia.
+            </p>
+
+        </section>
+
+
+        <!-- CUENTA REGRESIVA -->
+        <div class="cuenta-regresiva">
+
+            <h2>Falta muy poco</h2>
+
+            <div class="contador">
+
+                <div>
+                    <span id="dias">00</span>
+                    <small>Días</small>
+                </div>
+
+                <div>
+                    <span id="horas">00</span>
+                    <small>Horas</small>
+                </div>
+
+                <div>
+                    <span id="minutos">00</span>
+                    <small>Minutos</small>
+                </div>
+
+                <div>
+                    <span id="segundos">00</span>
+                    <small>Segundos</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTÓN VOLVER AL INICIO -->
+        <div class="volver-inicio">
+
+            <button id="volverInicio">
+                VOLVER AL INICIO
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MÚSICA -->
+    <audio id="musica" src="cancion.mp3" preload="auto"></audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
