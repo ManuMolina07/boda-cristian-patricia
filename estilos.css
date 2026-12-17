@@ -569,3 +569,47 @@ body::before {
     opacity: 0.65;
     z-index: -1;
 }
+
+/* BENDICION DE LOS PADRES */
+
+.bendicion-padres {
+    margin: 30px auto;
+    max-width: 600px;
+    padding: 20px 12px;
+}
+
+.bendicion-padres h2 {
+    font-size: 21px;
+    font-weight: normal;
+    color: #526447;
+    margin-bottom: 22px;
+}
+
+.padres-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.grupo-padres h3 {
+    font-size: 14px;
+    color: #526447;
+    margin-bottom: 12px;
+}
+
+.grupo-padres p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 8px 0;
+    color: #555044;
+}
+
+@media (max-width: 400px) {
+    .padres-columnas {
+        gap: 8px;
+    }
+
+    .grupo-padres p {
+        font-size: 12px;
+    }
+}
