@@ -78,7 +78,7 @@ volverInicio.addEventListener("click", function() {
 
 });
 
-/* PAUSAR MUSICA CUANDO LA PAGINA PASE A SEGUNDO PLANO */
+/* PAUSAR Y REANUDAR MUSICA AL SALIR Y VOLVER */
 
 document.addEventListener("visibilitychange", function() {
 
@@ -86,6 +86,10 @@ document.addEventListener("visibilitychange", function() {
 
     if (document.hidden) {
         musica.pause();
+    } else {
+        musica.play().catch(function() {
+            console.log("No se pudo reanudar la música automáticamente.");
+        });
     }
 
 });
