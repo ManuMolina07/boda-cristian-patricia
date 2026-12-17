@@ -574,15 +574,15 @@ body::before {
 
 .bendicion-padres {
     margin: 30px auto;
-    max-width: 600px;
+    max-width: 650px;
     padding: 20px 12px;
 }
 
 .bendicion-padres h2 {
-    font-size: 21px;
+    font-size: 24px;
     font-weight: normal;
     color: #526447;
-    margin-bottom: 22px;
+    margin-bottom: 25px;
 }
 
 .padres-columnas {
@@ -592,15 +592,15 @@ body::before {
 }
 
 .grupo-padres h3 {
-    font-size: 14px;
+    font-size: 17px;
     color: #526447;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
 }
 
 .grupo-padres p {
-    font-size: 13px;
-    line-height: 1.6;
-    margin: 8px 0;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 10px 0;
     color: #555044;
 }
 
@@ -610,6 +610,6 @@ body::before {
     }
 
     .grupo-padres p {
-        font-size: 12px;
+        font-size: 14px;
     }
 }
